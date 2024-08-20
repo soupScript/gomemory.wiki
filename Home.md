@@ -5,3 +5,9 @@
 [Checksize()](https://github.com/soupScript/gomemory/wiki/Checksize())
 
 [Getsum()](https://github.com/soupScript/gomemory/wiki/Getsum())
+
+[Realloc()](https://github.com/soupScript/gomemory/wiki/Realloc())
+
+[Dealloc()](https://github.com/soupScript/gomemory/wiki/Dealloc())
+
+[Optimize()](https://github.com/soupScript/gomemory/wiki/Optimize())
