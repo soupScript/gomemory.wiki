@@ -1,1 +1,1 @@
-Welcome to the gomemory wiki!
+[Add()](https://github.com/soupScript/gomemory/wiki/Add())
