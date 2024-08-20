@@ -11,3 +11,5 @@
 [Dealloc()](https://github.com/soupScript/gomemory/wiki/Dealloc())
 
 [Optimize()](https://github.com/soupScript/gomemory/wiki/Optimize())
+
+[Shift()](https://github.com/soupScript/gomemory/wiki/Shift())
