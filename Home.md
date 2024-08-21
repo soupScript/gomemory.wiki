@@ -13,3 +13,7 @@
 [Optimize()](https://github.com/soupScript/gomemory/wiki/Optimize())
 
 [Shift()](https://github.com/soupScript/gomemory/wiki/Shift())
+
+[TakeSnapShot()](https://github.com/soupScript/gomemory/wiki/TakeSnapShot())
+
+[LoadSnapShot()](https://github.com/soupScript/gomemory/wiki/LoadSnapShot())
